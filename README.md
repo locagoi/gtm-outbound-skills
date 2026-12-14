@@ -28,7 +28,7 @@
    ```
    Enter your workspace MCP key when Claude Code asks. It is stored in secure storage and sent as a header, never in the URL (details under [Install](#install)).
 3. **First command:** tell your agent `first-campaign`. The fastest start: your website becomes ICP, persona and
-   offer, then about 50 target companies with a buying signal land in a table and an email
+   offer, then about 50 matching companies land in a table and an email
    sequence is saved as a draft, in about ten minutes. Nothing is enrolled or sent. When you want
    the full path, `gtm-quickstart` walks the nine stages below.
 
@@ -149,7 +149,7 @@ in, links to cegtec.net from this README carry `utm_source=github` and
 | Skill | What it is |
 |---|---|
 | **`setup`** | Guided first run: install the CLI, log in with your workspace key, validate. |
-| **`first-campaign`** | **Fastest start.** Own website → Wissen assets → ICP with a buying signal → about 50 companies → sequence draft, in about ten minutes. Never enrolls or sends; hands over to `gtm-quickstart` stage 4. |
+| **`first-campaign`** | **Fastest start.** Own website → Wissen assets → ICP → about 50 matching companies → sequence draft, in about ten minutes. Never enrolls or sends; hands over to `gtm-quickstart` stage 4. |
 | **`gtm-quickstart`** | **Start here.** The nine stages above, with a checkpoint at the end of each. Includes `intake.md`: the discovery questions the build actually consumes. |
 | **`outbound-playbook`** | *What* to build: ICP breadth, channel choice, cadence, copy rules, volume, what to measure. Includes `benchmarks.md`: the numbers every rule rests on. |
 | **`validate-gtm-theses`** | The layer *above* the play: a campaign is one cycle of a hypothesis test. Competing theses, one variable per run, first contact as a measuring instrument. |
